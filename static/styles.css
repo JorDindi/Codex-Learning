@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background: #f5f7fb; margin: 0; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+a { color: #0055cc; text-decoration: none; }
+.panel { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.form-inline { display: flex; gap: 8px; align-items: end; }
+input, select, textarea, button { padding: 8px; border: 1px solid #d0d7e2; border-radius: 6px; }
+button { background: #0b63f6; color: #fff; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #e8ecf3; text-align: left; padding: 8px; font-size: 14px; }
+.flashes { list-style: none; padding: 0; }
+.flashes li { padding: 10px; border-radius: 6px; margin-bottom: 8px; }
+.success { background: #e6f8eb; color: #1f7a39; }
+.error { background: #fce8e8; color: #9d2323; }
+.crm-form { display: grid; gap: 8px; }

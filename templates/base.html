@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>מיני CRM</title><link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" /></head>
+<body><main class="container"><h1><a href="{{ url_for('index') }}">מיני CRM להזמנות</a></h1>{% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<ul class="flashes">{% for category, message in messages %}<li class="{{ category }}">{{ message }}</li>{% endfor %}</ul>{% endif %}{% endwith %}{% block content %}{% endblock %}</main></body></html>
